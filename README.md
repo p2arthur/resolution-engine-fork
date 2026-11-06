@@ -1,3 +1,26 @@
+# question.market Resolution Engine Reference
+
+Fork of question.market’s Go resolution-oracle engine, including DAG execution and validation tests.
+
+The source explores configurable resolution workflows and their execution model. The detailed upstream guide, examples, and attribution remain available below.
+
+## Provenance
+
+This repository is a fork of [qmrkt/resolution-engine](https://github.com/qmrkt/resolution-engine). Upstream authorship and license terms apply to the retained source. The fork may differ from the upstream default branch; inspect its commit history when reviewing a specific implementation.
+
+## Explore the repository
+
+- [`dag/`](dag/)
+- [`docs/`](docs/)
+- [`.github/`](.github/)
+
+## Project documentation
+
+The existing guide below preserves the project-specific setup, examples, and credits. Its commands describe the checked-in project; no deployment or transaction is performed by reading this repository.
+
+<details>
+<summary>Read the project guide</summary>
+
 # resolution-engine
 
 Async blueprint execution service for [question.market](https://question.market).
@@ -360,3 +383,9 @@ See [skills/README.md](skills/README.md) for details and verification steps.
 ## License
 
 See [LICENSE](./LICENSE).
+
+</details>
+
+## License
+
+See [LICENSE](LICENSE) for license terms and attribution.
